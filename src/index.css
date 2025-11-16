@@ -1,0 +1,39 @@
+/* Global styles */
+
+@font-face {
+  font-family: 'Sulphur Point';
+  src: url('/SulphurPoint-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --color-primary: #e5eeee;
+  --color-secondary: #79abea;
+  --color-tertiary: #989a9b;
+}
+
+html {
+  font-family: 'Sulphur Point', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
